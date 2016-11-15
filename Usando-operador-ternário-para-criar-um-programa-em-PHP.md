@@ -31,3 +31,5 @@ Pronto!
 o programa irá apresentar a seguinte mensagem:
 
 **O aluno Sérgio Parcial, ficou com média 6, e está Reprovado.**
+
+Observação: O código foi colocado de forma didática. Existem outras maneiras de escrevê-lo, por exemplo, usando vetores ou o operador ternário direto no echo, sem precisar criar uma variável específica para o mesmo.
