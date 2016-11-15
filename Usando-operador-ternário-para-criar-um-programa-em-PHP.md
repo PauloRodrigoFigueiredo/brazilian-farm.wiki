@@ -13,7 +13,9 @@ Vamos usar uma situação bem clichê. Um professor precisa saber a média de um
 $aluno = "Sérgio Parcial";
 
 $nota1 = 5;
+
 $nota2 = 5;
+
 $nota3 = 8;
 
 $media = (5+5+8)/3; #Calculando a média do aluno.
