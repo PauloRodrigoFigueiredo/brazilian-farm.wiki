@@ -1,6 +1,6 @@
 Segue abaixo, um programa, bem objetivo, para conseguir uma média utilizando operador ternário no PHP. Confira:
 
-Em primeiro ligar, para que serve o Operador Ternário em programação?
+Em primeiro lugar, para que serve o Operador Ternário em programação?
 
 O **operador ternário** tem a função de validar uma condição (if/else), e retornar uma valor verdadeiro ou falso.
 
